@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Realtime Conversation with Tools</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        #conversation_area {
+            width: 80%;
+            max-width: 600px;
+            height: 300px;
+            border: 1px solid #ccc;
+            overflow-y: scroll;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .message {
+            margin-bottom: 5px;
+        }
+        .user-message {
+            font-weight: bold;
+        }
+        .model-message {
+            color: blue;
+        }
+        #press_to_talk_button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        #tool_display_area {
+            width: 80%;
+            max-width: 600px;
+            min-height: 100px;
+            border: 1px solid #eee;
+            padding: 10px;
+            background-color: #f9f9f9;
+        }
+        #tool_display_area h3 {
+            margin-top: 0;
+            font-size: 1.1em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Realtime Conversation with Tools</h1>
+
+    <div id="conversation_area">
+        <!-- Chat messages will appear here -->
+    </div>
+
+    <button id="press_to_talk_button">Press and Hold to Talk</button>
+
+    <div id="tool_display_area">
+        <h3>Tool Display Area</h3>
+        <!-- Tool information will be displayed here -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
